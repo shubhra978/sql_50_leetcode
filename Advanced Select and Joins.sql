@@ -10,6 +10,7 @@ JOIN Employees e ON m.employee_id = e.reports_to
 GROUP BY m.employee_id, m.name
 ORDER BY m.employee_id
 
+    
 Primary Department for Each Employee
 select
 employee_id,
@@ -20,6 +21,7 @@ employee_id in
 (select employee_id  from Employee group by employee_id having count(department_id)=1 )
 group by employee_id
 
+    
 Triangle Judgement
 select x,
 y,

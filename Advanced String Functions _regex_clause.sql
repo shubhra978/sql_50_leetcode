@@ -6,8 +6,12 @@ from users
 order by user_id 
 
 Patients With a Condition
-Solution
-Easy
+select 
+patient_id,
+patient_name,
+conditions
+from Patients
+where conditions like '%DIAB1%'
 
 Delete Duplicate Emails
 WITH email_rank_cte AS (

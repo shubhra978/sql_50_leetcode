@@ -1,4 +1,5 @@
 Fix Names in a Table
+    
 select
 user_id,
 concat(upper(left(name,1)),lower(substring(name,2))) as name  
@@ -6,14 +7,17 @@ from users
 order by user_id 
 
 Patients With a Condition
+    
 select 
 patient_id,
 patient_name,
 conditions
 from Patients
-where conditions like '%DIAB1%'
+where conditions like 'DIAB1%' or conditions like '% DIAB1%'
 
+    
 Delete Duplicate Emails
+    
 WITH email_rank_cte AS (
     SELECT 
         id,
@@ -26,6 +30,7 @@ WHERE person.id = email_rank_cte.id
   AND email_rank_cte.email_rank > 1;
 
 Second Highest Salary
+    
   /*using subquery */
 select max(salary) as SecondHighestSalary 
 from employee

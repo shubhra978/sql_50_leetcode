@@ -46,10 +46,9 @@ SELECT (
 ) AS SecondHighestSalary;
 
 Group Sold Products By The Date
-Solution
-Easy
+
 
 List the Products Ordered in a Period
-Easy
+
 
 Find Users With Valid E-Mails

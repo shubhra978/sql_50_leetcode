@@ -5,7 +5,7 @@ from
     customers
     )
 
-SELECT 
+SELECT
     customer_id,
     email,
     name,
